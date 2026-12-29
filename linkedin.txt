@@ -1,0 +1,3 @@
+العنوان: AI adoption readiness scorecard in Python
+الوصف: A weighted readiness model across data, use case, skills, governance and infrastructure that returns a maturity level and a prioritised action list.
+المهارات: AI Strategy, Digital Transformation, Python, Assessment Design
