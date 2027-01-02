@@ -1,2 +1,11 @@
 __pycache__/
 *.py[cod]
+
+# local secrets and key files
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+secrets.json
